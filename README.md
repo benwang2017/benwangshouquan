@@ -1,4 +1,4 @@
-# benwangshouquan
+# DeskFolders桌面收纳盒（最终版)
 本软件根据GitHub上的开源项目改进而成
 
 原链接：https://github.com/el1cer/Desk-Folders/tree/main
